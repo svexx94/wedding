@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#6d7052">
+  <title>Makar &amp; Lida — 12 июня 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="hero" id="top">
+    <nav class="nav"><a class="monogram" href="#top">M <span>&</span> L</a><a href="#rsvp">Подтвердить присутствие</a></nav>
+    <div class="hero-inner">
+      <p class="eyebrow">С радостью приглашаем вас</p>
+      <h1>Makar <i>&amp;</i> Lida</h1>
+      <div class="hero-rule"></div>
+      <p class="hero-date">12 июня 2027</p>
+      <p class="hero-place">Котовицкая усадьба · Новгородская область</p>
+      <a class="round-link" href="#invitation" aria-label="Листать вниз">↓</a>
+    </div>
+    <span class="side-note">НАШ ОСОБЕННЫЙ ДЕНЬ</span>
+  </header>
+
+  <main>
+    <section class="intro section" id="invitation">
+      <p class="eyebrow">Дорогие родные и друзья</p>
+      <h2>Мы будем счастливы<br>разделить этот день с вами</h2>
+      <p class="body-copy">Приглашаем вас стать частью нашей истории и отпраздновать вместе с нами начало новой главы.</p>
+      <div class="date-stamp"><span>СУББОТА</span><strong>12</strong><span>ИЮНЯ · 2027</span></div>
+    </section>
+
+    <section class="schedule section">
+      <p class="eyebrow">План дня</p><h2>До встречи!</h2>
+      <div class="timeline">
+        <article><time>15:30</time><div><h3>Сбор гостей</h3><p>Встречаемся и настраиваемся на праздник</p></div></article>
+        <article><time>16:00</time><div><h3>Церемония</h3><p>Самый трогательный момент нашего дня</p></div></article>
+        <article><time>17:00</time><div><h3>Праздничный ужин</h3><p>Время тёплых слов, вкусной еды и танцев</p></div></article>
+      </div>
+    </section>
+
+    <section class="dress section">
+      <div class="dress-copy"><p class="eyebrow">Будем благодарны</p><h2>Дресс-код</h2>
+        <p class="body-copy">Нам будет очень приятно, если ваши образы будут соответствовать цветовой палитре нашей свадьбы. Вы можете выбрать любой оттенок из представленных.</p>
+        <div class="swatches">
+          <span style="--swatch:#a69588" title="Мокко"></span><span style="--swatch:#e4bfb5" title="Пудровый"></span><span style="--swatch:#9baa83" title="Шалфей"></span><span style="--swatch:#805d49" title="Какао"></span><span style="--swatch:#696b45" title="Оливковый"></span><span style="--swatch:#484039" title="Горький шоколад"></span>
+        </div>
+        <p class="swatch-labels">Мокко · Пудровый · Шалфей · Какао · Оливковый · Шоколадный</p>
+      </div>
+      <div class="dress-art"><span>THE<br>WEDDING<br>PALETTE</span><i>12 / 06 / 27</i></div>
+    </section>
+
+    <section class="location section">
+      <p class="eyebrow">Место встречи</p><h2>Котовицкая усадьба</h2>
+      <p class="body-copy">Новгородская область, Новгородский район,<br>Трубичинское сельское поселение, деревня Котовицы,<br>Драгунская улица, 55.</p>
+      <a class="outline-button" href="https://yandex.ru/maps/?text=Новгородская%20область%2C%20деревня%20Котовицы%2C%20Драгунская%20улица%2C%2055" target="_blank" rel="noopener">Посмотреть на карте ↗</a>
+    </section>
+
+    <section class="rsvp section" id="rsvp">
+      <p class="eyebrow">Пожалуйста, ответьте</p><h2>Вы с нами?</h2>
+      <p class="body-copy">Будем благодарны, если вы подтвердите своё присутствие до <strong>1 марта 2027 года</strong>.</p>
+      <form id="rsvp-form">
+        <label for="guest-name">Ваше имя и фамилия</label>
+        <input id="guest-name" name="name" type="text" maxlength="100" placeholder="Например, Анна Иванова" required>
+        <fieldset><legend>Сможете ли вы присутствовать?</legend>
+          <label class="choice"><input type="radio" name="attendance" value="yes" required><span>Да, с удовольствием буду!</span></label>
+          <label class="choice"><input type="radio" name="attendance" value="no"><span>К сожалению, не смогу</span></label>
+        </fieldset>
+        <button class="solid-button" type="submit">Отправить ответ</button>
+        <p class="form-message" id="form-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer><p>Makar <i>&amp;</i> Lida</p><span>12 · 06 · 2027</span><a href="#top">Наверх ↑</a></footer>
+
+  <section class="admin-panel" id="admin-panel" hidden>
+    <div class="admin-card">
+      <button class="close-admin" id="close-admin" aria-label="Закрыть">×</button>
+      <p class="eyebrow">Только для организаторов</p><h2>Ответы гостей</h2>
+      <form id="admin-login"><label for="admin-email">Электронная почта</label><input id="admin-email" type="email" required><label for="admin-password">Пароль</label><input id="admin-password" type="password" required><button class="solid-button">Войти</button></form>
+      <div id="admin-results" hidden><div class="stats"><div><b id="yes-count">0</b><span>Придут</span></div><div><b id="no-count">0</b><span>Не придут</span></div></div><button class="outline-button" id="refresh-guests">Обновить список</button><button class="text-button" id="admin-logout">Выйти</button><div class="guest-list" id="guest-list"></div></div>
+      <p class="form-message" id="admin-message"></p>
+    </div>
+  </section>
+  <button class="admin-trigger" id="admin-trigger" aria-label="Открыть вход организатора">•</button>
+</body>
+</html>
